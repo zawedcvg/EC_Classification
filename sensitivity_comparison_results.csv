@@ -1,0 +1,6 @@
+k,bitscore_threshold,sensitivity,macro_f1,coverage,queries_with_hits
+1,,fast,0.20671834625322996,0.21875,28
+1,,sensitive,0.4857881136950904,0.5,64
+1,,more-sensitive,0.4857881136950904,0.5,64
+1,,very-sensitive,0.5478036175710593,0.5625,72
+1,,ultra-sensitive,0.5633074935400516,0.578125,74
